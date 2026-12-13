@@ -1,0 +1,18 @@
+# Only the authored extension source, tests and project docs belong in Git.
+*
+!/.gitignore
+!/*.md
+!/scoring/
+!/scoring/*.java
+!/tests/
+!/tests/*.java
+!/docs/
+!/docs/*.md
+!/scripts/
+!/scripts/*.sh
+!/.github/
+!/.github/*.md
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
+!/.github/workflows/
+!/.github/workflows/*.yml

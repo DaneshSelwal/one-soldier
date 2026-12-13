@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible issue in a One Soldier extension
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Build, device model and Android version
+      description: Leave out serial numbers and account details.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: Include the theme, difficulty and input sequence.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
