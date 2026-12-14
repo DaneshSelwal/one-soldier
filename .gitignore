@@ -16,3 +16,13 @@
 !/.github/ISSUE_TEMPLATE/*.yml
 !/.github/workflows/
 !/.github/workflows/*.yml
+
+# Reviewed emulator captures only
+!/docs/screenshots/
+!/docs/screenshots/4.71.0/
+!/docs/screenshots/4.71.0/desert.png
+!/docs/screenshots/4.71.0/lava.png
+!/docs/screenshots/4.71.0/menu.png
+!/docs/screenshots/4.71.0/moon.png
+!/docs/screenshots/4.71.0/moonlight.png
+!/docs/screenshots/4.71.0/snow.png

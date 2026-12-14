@@ -17,4 +17,4 @@ Use a local emulator or a test device with a permitted host build. Record the ve
 - Rescue at full health, take damage and check the reserve. Pause during smoke and verify timers stop.
 - Complete a wave, switch difficulty and restart. Check that wave completion preserves the total and that bests stay separate.
 
-CI cannot verify the host callbacks, rendering, device input, audio or saved preferences. Keep device captures and logs outside Git.
+CI cannot verify the host callbacks, rendering, device input, audio or saved preferences. Keep raw device captures and logs outside Git. Review emulator screenshots for private information before adding selected images to the versioned documentation gallery.

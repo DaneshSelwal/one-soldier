@@ -2,11 +2,30 @@
 
 [![Extension checks](https://github.com/DaneshSelwal/one-soldier/actions/workflows/checks.yml/badge.svg)](https://github.com/DaneshSelwal/one-soldier/actions/workflows/checks.yml)
 
-One Soldier is a personal Android modification of [Air Attack (Ad) by Four Pixels Games](https://play.google.com/store/apps/details?id=dk.logisoft.airattack). Danesh Selwal maintains this collection of Java extensions for the game.
+**Android · v4.71.0 · Build 256**  ·  [Screenshots](#screenshots)  ·  [Changelog](CHANGELOG.md)  ·  [Credits](CREDITS.md)
 
-**Current development version · 4.71.0 · Android build 256**
+[![Moonlight gameplay with a jet above purple hills and a highlighted ridge](docs/screenshots/4.71.0/moonlight.png)](docs/screenshots/4.71.0/moonlight.png)
 
-This repository contains the extensions, their tests and engineering notes. The host game, integration files, artwork, fonts, APKs and signing material are excluded. A checkout can run the rules tests and compile the Android code. Building a playable app requires the separate local host project.
+*Moonlight · A bright ridge marks the playable ground against the distant hills.*
+
+One Soldier is Danesh Selwal’s personal Android modification of [Air Attack (Ad) by Four Pixels Games](https://play.google.com/store/apps/details?id=dk.logisoft.airattack).
+
+## Screenshots
+
+Select any screenshot to open the full 2400 × 1080 capture from the Android emulator.
+
+| Lava | Snow |
+| :---: | :---: |
+| [![Lava terrain against a glowing volcano and orange sky](docs/screenshots/4.71.0/lava.png)](docs/screenshots/4.71.0/lava.png) | [![Snow terrain with a helicopter over icy mountain peaks](docs/screenshots/4.71.0/snow.png)](docs/screenshots/4.71.0/snow.png) |
+| **Moon** | **Desert** |
+| [![Moon terrain with a spacecraft and Earth above the horizon](docs/screenshots/4.71.0/moon.png)](docs/screenshots/4.71.0/moon.png) | [![Desert gameplay above sandstone cliffs and sunlit dunes](docs/screenshots/4.71.0/desert.png)](docs/screenshots/4.71.0/desert.png) |
+
+<details>
+<summary><strong>Home menu and theme selector</strong></summary>
+
+[![Home screen with the theme selector and Play, Controls, Settings and Close buttons](docs/screenshots/4.71.0/menu.png)](docs/screenshots/4.71.0/menu.png)
+
+</details>
 
 ## What changes in the game
 
@@ -16,6 +35,8 @@ This repository contains the extensions, their tests and engineering notes. The 
 - A brighter terrain edge separates the playable surface from distant scenery. The four main buttons have distinct icons and text labels.
 
 ## Verify a checkout
+
+This repository contains the Java extensions, tests, documentation and selected screenshots. Building a playable APK requires the separate local host project. Host code, standalone game assets and signing material are excluded.
 
 Install JDK 17 and run the rules tests from the repository root.
 

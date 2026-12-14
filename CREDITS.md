@@ -8,6 +8,6 @@
 
 One Soldier uses an existing game as its local host. It is an unofficial modification. No affiliation with or endorsement by Four Pixels Games is claimed.
 
-The host game and its third-party content remain the work of their respective creators. No host code, original sprites, audio, packaged fonts, game screenshots or installers are included here. References to host resources in the Java code identify runtime dependencies.
+The host game and its third-party content remain the work of their respective creators. The README screenshots show the integrated v4.71.0 build running on an Android emulator. They include imagery from the original game alongside the One Soldier modifications. Host code, standalone sprites, audio, packaged fonts and installers are excluded. References to host resources in the Java code identify runtime dependencies.
 
 No open-source license has been selected for the extensions. The repository does not grant permission to redistribute the host game or its assets.
