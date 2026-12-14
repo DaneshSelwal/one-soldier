@@ -20,3 +20,7 @@ The local Android host owns input, physics, collision masks, level generation an
 4. On menu screens, HomeIcons generates tiles at the resource density. The host caches them and retains its input rectangles. TitleScreen handles the startup transition.
 
 The renderer assumes serialized drawing on the host render thread. Shared paints and cached bitmaps should stay on that thread. The Android SDK supplies compile-time types only. Real resources and device behavior require an integrated build.
+
+## Controls guide
+
+The host supplies the layout, four touch lessons, the survival page and Android string resources. ControlsGuide displays one sampled screenshot at a time, scales touch markers with the screenshot and resets the reading position on page changes. Keep the original 20:9 frame when replacing a diagram and check marker placement against the new capture. The separate gamepad view uses text labels.

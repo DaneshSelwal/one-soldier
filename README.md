@@ -2,7 +2,7 @@
 
 [![Extension checks](https://github.com/DaneshSelwal/one-soldier/actions/workflows/checks.yml/badge.svg)](https://github.com/DaneshSelwal/one-soldier/actions/workflows/checks.yml)
 
-**Android · v4.71.0 · Build 256**  ·  [Screenshots](#screenshots)  ·  [Changelog](CHANGELOG.md)  ·  [Credits](CREDITS.md)
+**Android · v4.72.0 · Build 257**  ·  [Screenshots](#screenshots)  ·  [Changelog](CHANGELOG.md)  ·  [Credits](CREDITS.md)
 
 [![Moonlight gameplay with a jet above purple hills and a highlighted ridge](docs/screenshots/4.71.0/moonlight.png)](docs/screenshots/4.71.0/moonlight.png)
 
@@ -23,9 +23,21 @@ Select any screenshot to open the full 2400 × 1080 capture from the Android emu
 <details>
 <summary><strong>Home menu and theme selector</strong></summary>
 
-[![Home screen with the theme selector and Play, Controls, Settings and Close buttons](docs/screenshots/4.71.0/menu.png)](docs/screenshots/4.71.0/menu.png)
+[![Home screen with the theme selector and Play, Controls, Settings and Close buttons](docs/screenshots/4.72.0/menu.png)](docs/screenshots/4.72.0/menu.png)
 
 </details>
+
+## Controls and survival tips
+
+Open **Controls** from the main menu. Each page shows where to touch or swipe. Select a thumbnail to see the full gesture.
+
+| [Move](docs/screenshots/4.72.0/move.png) | [Jump](docs/screenshots/4.72.0/jump.png) |
+| :---: | :---: |
+| [![Hold beside the soldier](docs/screenshots/4.72.0/move.png)](docs/screenshots/4.72.0/move.png) | [![Swipe up to jump](docs/screenshots/4.72.0/jump.png)](docs/screenshots/4.72.0/jump.png) |
+| **Fire** | **Dig** |
+| [![Tap ahead of an aircraft](docs/screenshots/4.72.0/fire.png)](docs/screenshots/4.72.0/fire.png) | [![Hold the soldier and drag through the ground](docs/screenshots/4.72.0/dig.png)](docs/screenshots/4.72.0/dig.png) |
+
+[![Survival tips for scoring, pilot rescues and smoke](docs/screenshots/4.72.0/tips.png)](docs/screenshots/4.72.0/tips.png)
 
 ## What changes in the game
 

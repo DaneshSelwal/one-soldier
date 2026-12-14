@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.72.0 · Build 257
+
+- Replaced legacy tutorial pictures with five One Soldier gameplay captures and touch markers.
+- Rewrote the first-run invitation, touch instructions, gamepad guide and survival tips.
+- Verified page navigation, dismissal and reopening on the Android emulator. Checked layouts at 2400 × 1080 and 1920 × 1080. Gameplay rules are unchanged.
+
 ## 4.71.0 · Build 256 · Preview
 
 - Darkened soil across five themes, lifted the distant horizon and added a narrow edge highlight that follows terrain changes.
